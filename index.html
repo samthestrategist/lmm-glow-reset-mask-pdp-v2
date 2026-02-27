@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Reset Mask™ — Red Light Therapy LED Face Mask | Little Miss Mineral</title>
+<meta name="description" content="FDA-cleared red + near-infrared LED face mask (633nm + 830nm). Wireless, 10-minute sessions. Clinically studied wavelengths for collagen renewal, fine lines, and radiance. 90-day guarantee. $149.25 with code SECRET25.">
+<meta property="og:title" content="Your 10-Minute Skin Reset — Glow Reset Mask™">
+<meta property="og:description" content="The same wavelengths dermatologists use in-office. Now wireless and under $200. FDA-cleared. 90-day money-back guarantee.">
+<meta property="og:image" content="images/PDP_HERO.png">
+<meta property="og:type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg-primary: #FCFCF7;
+  --bg-dark: #0A0A0A;
+  --bg-dark-alt: #111111;
+  --bg-card: #F5F5F0;
+  --text-primary: #111111;
+  --text-inverted: #FFFFFF;
+  --text-muted: #666666;
+  --brand-accent: #C0392B;
+  --brand-accent-light: #E74C3C;
+  --brand-warm: #D4443B;
+  --brand-glow: #FF6B5A;
+  --border-light: #E5E5E0;
+  --border-dark: #333333;
+  --font: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --max-w: 1200px;
+  --section-pad: 100px;
+  --section-pad-m: 56px;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font); color: var(--text-primary); background: var(--bg-primary); line-height: 1.65; font-size: 16px; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+@media (max-width: 767px) { .container { padding: 0 16px; } }
+
+/* NAV */
+.nav { position: sticky; top: 0; z-index: 1000; background: rgba(252,252,247,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border-light); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+.nav-logo { font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.nav-links { display: flex; gap: 32px; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+.nav-links a:hover { color: var(--text-primary); }
+.nav-cta { background: var(--brand-accent); color: #fff; padding: 10px 24px; border-radius: 100px; font-size: 13px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; transition: transform 0.2s, box-shadow 0.2s; }
+.nav-cta:hover { transform: scale(1.02); box-shadow: 0 4px 16px rgba(192,57,43,0.3); }
+@media (max-width: 767px) {
+  .nav-links { display: none; }
+  .nav-inner { padding: 0 16px; }
+}
+
+/* HERO */
+.hero { background: var(--bg-dark); color: var(--text-inverted); padding: 120px 0 100px; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.hero-overline { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brand-glow); margin-bottom: 20px; }
+.hero h1 { font-size: 52px; font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 20px; }
+.hero-subtitle { font-size: 18px; color: #BBBBBB; line-height: 1.6; margin-bottom: 28px; }
+.hero-price { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+.hero-price .original { text-decoration: line-through; color: #888; font-size: 20px; font-weight: 400; margin-left: 12px; }
+.hero-badge { display: inline-block; background: var(--brand-glow); color: #fff; padding: 4px 14px; border-radius: 100px; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 28px; }
+.btn-primary { display: inline-block; background: var(--brand-accent); color: #fff; padding: 16px 40px; border-radius: 100px; font-size: 15px; font-weight: 700; letter-spacing: 0.03em; transition: transform 0.2s, box-shadow 0.2s; }
+.btn-primary:hover { transform: scale(1.02); box-shadow: 0 4px 24px rgba(192,57,43,0.35); }
+.hero-trust { margin-top: 20px; font-size: 14px; color: #999; }
+.hero-trust span { color: #FFB300; }
+.hero-img { text-align: center; }
+.hero-img img { max-height: 520px; margin: 0 auto; border-radius: 12px; }
+@media (max-width: 767px) {
+  .hero { padding: 80px 0 60px; }
+  .hero-grid { grid-template-columns: 1fr; text-align: center; }
+  .hero h1 { font-size: 34px; }
+  .hero-img { order: -1; margin-bottom: 24px; }
+  .hero-img img { max-height: 340px; }
+}
+
+/* SOCIAL PROOF BAR */
+.social-proof { padding: 28px 0; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light); background: var(--bg-primary); }
+.social-proof-inner { display: flex; align-items: center; justify-content: center; gap: 48px; flex-wrap: wrap; }
+.social-proof-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+.social-proof-logos { display: flex; gap: 40px; align-items: center; font-size: 16px; font-weight: 600; color: #999; letter-spacing: 0.02em; }
+.social-proof-logos span { opacity: 0.6; }
+
+/* BENEFITS */
+.benefits { padding: var(--section-pad) 0; background: var(--bg-primary); }
+.section-heading { text-align: center; font-size: 38px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; margin-bottom: 56px; }
+.benefits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.benefit-card { padding: 32px; border-radius: 12px; background: var(--bg-card); }
+.benefit-icon { width: 48px; height: 48px; background: var(--brand-accent); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 22px; }
+.benefit-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 10px; }
+.benefit-card p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+@media (max-width: 767px) {
+  .benefits { padding: var(--section-pad-m) 0; }
+  .section-heading { font-size: 28px; margin-bottom: 36px; }
+  .benefits-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+/* TECHNOLOGY SECTION (dark) */
+.technology { padding: var(--section-pad) 0; background: var(--bg-dark); color: var(--text-inverted); }
+.tech-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.tech-overline { font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brand-glow); margin-bottom: 16px; }
+.tech-headline { font-size: 36px; font-weight: 700; line-height: 1.15; margin-bottom: 28px; }
+.tech-body p { font-size: 16px; line-height: 1.7; color: #CCC; margin-bottom: 20px; }
+.tech-img img { border-radius: 12px; }
+@media (max-width: 767px) {
+  .technology { padding: var(--section-pad-m) 0; }
+  .tech-grid { grid-template-columns: 1fr; gap: 32px; }
+  .tech-headline { font-size: 26px; }
+}
+
+/* HOW IT WORKS */
+.how-it-works { padding: var(--section-pad) 0; background: var(--bg-primary); }
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.step { text-align: center; }
+.step-number { width: 56px; height: 56px; border-radius: 50%; background: var(--brand-accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; margin: 0 auto 20px; }
+.step img { width: 100%; max-width: 280px; border-radius: 12px; margin: 0 auto 20px; }
+.step h3 { font-size: 20px; font-weight: 600; margin-bottom: 10px; }
+.step p { font-size: 15px; color: var(--text-muted); line-height: 1.6; max-width: 300px; margin: 0 auto; }
+@media (max-width: 767px) {
+  .how-it-works { padding: var(--section-pad-m) 0; }
+  .steps-grid { grid-template-columns: 1fr; gap: 48px; }
+}
+
+/* CLINICAL */
+.clinical { padding: var(--section-pad) 0; background: var(--bg-card); }
+.clinical-content { max-width: 800px; margin: 0 auto; }
+.study { margin-bottom: 36px; padding-bottom: 36px; border-bottom: 1px solid var(--border-light); }
+.study:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.study-claim { font-size: 18px; font-weight: 600; margin-bottom: 12px; color: var(--brand-accent); }
+.study p { font-size: 15px; color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; }
+.study cite { font-size: 13px; color: #999; font-style: italic; }
+.clinical-footnote { margin-top: 40px; font-size: 13px; color: #999; text-align: center; font-style: italic; }
+@media (max-width: 767px) { .clinical { padding: var(--section-pad-m) 0; } }
+
+/* REVIEWS */
+.reviews { padding: var(--section-pad) 0; background: var(--bg-primary); }
+.reviews-header { text-align: center; margin-bottom: 48px; }
+.reviews-stars { color: #FFB300; font-size: 24px; margin-bottom: 8px; }
+.reviews-count { font-size: 14px; color: var(--text-muted); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.review-card { background: #fff; border-radius: 12px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.review-stars { color: #FFB300; font-size: 16px; margin-bottom: 12px; }
+.review-quote { font-size: 15px; line-height: 1.65; color: var(--text-primary); margin-bottom: 16px; font-style: italic; }
+.review-author { font-size: 13px; font-weight: 600; }
+.review-tag { display: inline-block; background: var(--bg-card); padding: 2px 10px; border-radius: 100px; font-size: 11px; font-weight: 500; color: var(--text-muted); margin-top: 8px; }
+@media (max-width: 767px) {
+  .reviews { padding: var(--section-pad-m) 0; }
+  .reviews-grid { grid-template-columns: 1fr; }
+}
+
+/* WHATS INSIDE */
+.whats-inside { padding: var(--section-pad) 0; background: var(--bg-primary); }
+.ingredient-row { border-bottom: 1px solid var(--border-light); padding: 28px 0; }
+.ingredient-row:first-of-type { border-top: 1px solid var(--border-light); }
+.ingredient-cat { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--brand-accent); margin-bottom: 8px; }
+.ingredient-row h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+.ingredient-row p { font-size: 15px; color: var(--text-muted); line-height: 1.65; }
+
+/* LIFESTYLE (dark) */
+.lifestyle { padding: var(--section-pad) 0; background: var(--bg-dark); color: var(--text-inverted); }
+.lifestyle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.lifestyle h2 { font-size: 36px; font-weight: 700; margin-bottom: 20px; }
+.lifestyle p { font-size: 16px; line-height: 1.7; color: #CCC; margin-bottom: 24px; }
+.lifestyle img { border-radius: 12px; }
+@media (max-width: 767px) {
+  .lifestyle { padding: var(--section-pad-m) 0; }
+  .lifestyle-grid { grid-template-columns: 1fr; gap: 32px; }
+  .lifestyle h2 { font-size: 26px; }
+}
+
+/* COMPARISON (dark) */
+.comparison { padding: var(--section-pad) 0; background: var(--bg-dark-alt); color: var(--text-inverted); }
+.comparison table { width: 100%; max-width: 800px; margin: 0 auto; border-collapse: collapse; }
+.comparison th, .comparison td { padding: 16px 20px; text-align: left; font-size: 15px; border-bottom: 1px solid var(--border-dark); }
+.comparison th { font-weight: 600; color: var(--text-inverted); }
+.comparison td:first-child { color: #BBB; font-weight: 500; }
+.comparison td:nth-child(2) { color: var(--brand-glow); font-weight: 600; }
+.comparison td:nth-child(3) { color: #888; }
+@media (max-width: 767px) {
+  .comparison { padding: var(--section-pad-m) 0; }
+  .comparison th, .comparison td { padding: 12px 10px; font-size: 13px; }
+}
+
+/* FAQ */
+.faq { padding: var(--section-pad) 0; background: var(--bg-primary); }
+.faq-list { max-width: 720px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--border-light); }
+.faq-q { padding: 24px 0; font-size: 17px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+.faq-q::after { content: '+'; font-size: 24px; font-weight: 300; color: var(--text-muted); transition: transform 0.3s; }
+.faq-item.open .faq-q::after { transform: rotate(45deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+.faq-a-inner { padding: 0 0 24px; font-size: 15px; color: var(--text-muted); line-height: 1.7; }
+@media (max-width: 767px) { .faq { padding: var(--section-pad-m) 0; } }
+
+/* FINAL CTA */
+.final-cta { padding: var(--section-pad) 0; background: var(--brand-accent); color: #fff; text-align: center; }
+.final-cta h2 { font-size: 40px; font-weight: 700; margin-bottom: 16px; }
+.final-cta .subtext { font-size: 17px; opacity: 0.9; margin-bottom: 32px; line-height: 1.5; }
+.btn-white { display: inline-block; background: #fff; color: var(--brand-accent); padding: 16px 40px; border-radius: 100px; font-size: 15px; font-weight: 700; transition: transform 0.2s, box-shadow 0.2s; }
+.btn-white:hover { transform: scale(1.02); box-shadow: 0 4px 24px rgba(0,0,0,0.15); }
+.btn-secondary { display: inline-block; border: 2px solid rgba(255,255,255,0.5); color: #fff; padding: 14px 36px; border-radius: 100px; font-size: 14px; font-weight: 600; margin-left: 16px; transition: border-color 0.2s; }
+.btn-secondary:hover { border-color: #fff; }
+.final-trust { margin-top: 24px; font-size: 13px; opacity: 0.8; }
+@media (max-width: 767px) {
+  .final-cta { padding: var(--section-pad-m) 0; }
+  .final-cta h2 { font-size: 28px; }
+  .btn-secondary { margin-left: 0; margin-top: 12px; display: block; }
+  .btn-white { display: block; }
+}
+
+/* FOOTER */
+.footer { padding: 60px 0 24px; background: var(--bg-dark); color: #999; }
+.footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-bottom: 40px; }
+.footer h4 { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; margin-bottom: 16px; }
+.footer a { display: block; font-size: 14px; color: #999; margin-bottom: 10px; transition: color 0.2s; }
+.footer a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid var(--border-dark); padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.footer-disclaimer { margin-top: 20px; font-size: 11px; color: #666; line-height: 1.5; }
+@media (max-width: 767px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+}
+
+/* SCROLL ANIMATION */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Little Miss Mineral</div>
+    <div class="nav-links">
+      <a href="#benefits">Shop</a>
+      <a href="#technology">Science</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="https://orthocliner.myshopify.com/cart/48025354600603:1?discount=SECRET25" class="nav-cta">Shop Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-overline">GLOW RESET MASK™ — LED LIGHT THERAPY</div>
+        <h1>Your 10-Minute Skin Reset</h1>
+        <p class="hero-subtitle">Red + near-infrared light at the exact wavelengths dermatologists use in-office. 633nm + 830nm. FDA-cleared. Wireless.</p>
+        <div class="hero-price">$149.25 <span class="original">$197</span></div>
+        <div class="hero-badge">SECRET25 — 25% Off</div><br>
+        <a href="https://orthocliner.myshopify.com/cart/48025354600603:1?discount=SECRET25" class="btn-primary">Try It Risk-Free</a>
+        <div class="hero-trust"><span>★★★★★</span> 2,400+ Verified Reviews · 90-Day Money-Back Guarantee</div>
+      </div>
+      <div class="hero-img">
+        <img src="images/PDP_HERO.png" alt="Glow Reset Mask LED face mask with red light glow" width="600" height="600" loading="eager">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF BAR -->
+<section class="social-proof">
+  <div class="container">
+    <div class="social-proof-inner">
+      <span class="social-proof-label">As Featured In</span>
+      <div class="social-proof-logos">
+        <span>Vogue</span><span>Allure</span><span>Good Housekeeping</span><span>Forbes</span><span>Elle</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEY BENEFITS -->
+<section class="benefits" id="benefits">
+  <div class="container">
+    <h2 class="section-heading fade-in">Clinically Studied Wavelengths.<br>Whole-Face Benefits.</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">🧬</div>
+        <h3>Collagen Renewal</h3>
+        <p>633nm red light penetrates the dermis and reactivates fibroblast cells — your body's natural collagen factories. Clinical studies show a 30% reduction in wrinkles within 8 weeks.</p>
+      </div>
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">⚡</div>
+        <h3>Cellular Energy Restoration</h3>
+        <p>Near-infrared light at 830nm is absorbed by cytochrome c oxidase in your mitochondria, boosting ATP production — the energy currency your skin cells need to repair and regenerate.</p>
+      </div>
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">↑</div>
+        <h3>Firmness & Elasticity</h3>
+        <p>Increased collagen and elastin synthesis restores the structural support that diminishes after 35. Skin feels visibly firmer and more resilient within weeks.</p>
+      </div>
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">🌊</div>
+        <h3>Reduced Inflammation</h3>
+        <p>Red and near-infrared wavelengths decrease pro-inflammatory cytokines. Users report less morning redness, calmer skin, and improved rosacea symptoms.</p>
+      </div>
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">✨</div>
+        <h3>Circulation & Radiance</h3>
+        <p>NIR light increases microcirculation, delivering more oxygen and nutrients to skin tissue. The result: that lit-from-within luminosity you haven't seen since your 30s.</p>
+      </div>
+      <div class="benefit-card fade-in">
+        <div class="benefit-icon">🎨</div>
+        <h3>Tone & Texture</h3>
+        <p>Accelerated cellular turnover reduces hyperpigmentation, smooths texture, and minimizes the appearance of dark spots and sun damage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY (DARK) -->
+<section class="technology" id="technology">
+  <div class="container">
+    <div class="tech-grid fade-in">
+      <div>
+        <div class="tech-overline">THE SCIENCE</div>
+        <h2 class="tech-headline">Mitochondrial Glow Reset™ — Why Creams Can't Do What Light Does</h2>
+        <div class="tech-body">
+          <p>After 40, your skin cells produce dramatically less ATP — the molecular fuel that powers every repair process in your body. Without this energy, fibroblasts slow down. Collagen production drops. Circulation fades. Your skin isn't aging because time passed. It's aging because the cellular power source is running out.</p>
+          <p>No serum addresses this. Topical ingredients work on the surface. The Glow Reset Mask works at the source — your mitochondria.</p>
+          <p>When red light at 633nm and near-infrared light at 830nm reach your skin cells, they're absorbed by an enzyme called cytochrome c oxidase. This triggers a cascade: ATP production increases, nitric oxide is released, blood flow improves, and fibroblasts wake up. Your skin starts doing what it used to do naturally — making collagen, repairing damage, and renewing itself from the inside out.</p>
+          <p>This isn't cosmetic. It's photobiomodulation — the same mechanism used in dermatology offices worldwide. We put it in a wireless mask you can wear while you read, meditate, or watch your show. Ten minutes. That's all it takes.</p>
+        </div>
+      </div>
+      <div class="tech-img">
+        <img src="images/PDP_TECHNOLOGY.png" alt="Skin cross-section showing 633nm and 830nm wavelength penetration" width="600" height="600" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works">
+  <div class="container">
+    <h2 class="section-heading fade-in">How It Works</h2>
+    <div class="steps-grid">
+      <div class="step fade-in">
+        <div class="step-number">1</div>
+        <img src="images/PDP_STEP1.png" alt="Woman cleansing face" loading="lazy">
+        <h3>Cleanse Your Skin</h3>
+        <p>Start with clean, dry skin. Remove all makeup and skincare so light reaches the dermis unobstructed.</p>
+      </div>
+      <div class="step fade-in">
+        <div class="step-number">2</div>
+        <img src="images/PDP_STEP2.png" alt="Woman wearing LED mask on couch" loading="lazy">
+        <h3>Wear for 10 Minutes</h3>
+        <p>Place the mask comfortably over your face. The wireless, lightweight design means you can move freely. Relax while 633nm + 830nm light does the work.</p>
+      </div>
+      <div class="step fade-in">
+        <div class="step-number">3</div>
+        <img src="images/PDP_STEP3.png" alt="Woman with radiant glowing skin" loading="lazy">
+        <h3>See the Reset</h3>
+        <p>Most women notice a visible glow after their first session. By week 4, fine lines soften. By week 8, friends start asking what you've done differently.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLINICAL STUDIES -->
+<section class="clinical">
+  <div class="container">
+    <h2 class="section-heading fade-in">Backed by Published Research</h2>
+    <div class="clinical-content">
+      <div class="study fade-in">
+        <div class="study-claim">Red light at 633nm significantly increases collagen density.</div>
+        <p>A 2014 study published in <em>Photomedicine and Laser Surgery</em> found that subjects treated with 633nm red light showed a 30% reduction in wrinkle severity and significant increases in collagen density after 30 sessions.</p>
+        <cite>Wunsch & Matuschka, 2014. Photomed Laser Surg. 32(2):93-100.</cite>
+      </div>
+      <div class="study fade-in">
+        <div class="study-claim">Near-infrared light at 830nm accelerates wound healing and tissue repair.</div>
+        <p>A controlled trial demonstrated that 830nm NIR therapy increased fibroblast proliferation by 155-171% and enhanced collagen synthesis compared to untreated controls.</p>
+        <cite>Barolet, 2008. Semin Cutan Med Surg. 27(4):227-238.</cite>
+      </div>
+      <div class="study fade-in">
+        <div class="study-claim">LED phototherapy improves skin complexion, tone, and texture.</div>
+        <p>Participants using combination red + NIR LED therapy reported significant improvements in skin roughness, fine lines, and overall complexion within 12 weeks.</p>
+        <cite>Russell et al., 2005. J Cosmet Laser Ther. 7(3-4):196-200.</cite>
+      </div>
+    </div>
+    <p class="clinical-footnote">The Glow Reset Mask uses the same clinically-validated wavelengths (633nm + 830nm) studied in peer-reviewed photobiomodulation research.</p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="reviews-header fade-in">
+      <h2 class="section-heading">2,400+ Women. Real Results.</h2>
+      <div class="reviews-stars">★★★★★</div>
+      <div class="reviews-count">4.7 out of 5.0</div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"My husband noticed before I said anything — what man notices that? After 3 weeks, he asked if I'd done something different. I just smiled."</p>
+        <div class="review-author">Jennifer M. · Verified Buyer</div>
+        <span class="review-tag">Fine Lines</span>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"I was skeptical. I'd already wasted $400 on an Omnilux that broke. This mask actually works — my skin looks brighter, smoother, and more even in tone after 6 weeks."</p>
+        <div class="review-author">Rachel T. · Verified Buyer</div>
+        <span class="review-tag">Radiance</span>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"The easiest ritual I've ever committed to. Put it on, relax for 10 minutes, take it off. My aesthetician asked what I changed at my last appointment."</p>
+        <div class="review-author">Diane K. · Verified Buyer</div>
+        <span class="review-tag">Routine</span>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-quote">"Less inflammation and redness in the morning after using it before bed. My rosacea has calmed down noticeably. I wish I'd tried this years ago."</p>
+        <div class="review-author">Kristin A. · Verified Buyer</div>
+        <span class="review-tag">Redness</span>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-quote">"I stack it with my tretinoin, vitamin C, and peptide serum. The mask is the final step that ties everything together. My skin hasn't looked this good since my 30s."</p>
+        <div class="review-author">Lisa W. · Verified Buyer</div>
+        <span class="review-tag">Skin Texture</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="whats-inside">
+  <div class="container">
+    <h2 class="section-heading fade-in">What's Inside the Glow Reset Mask</h2>
+    <div style="max-width:800px;margin:0 auto;">
+      <div class="ingredient-row fade-in">
+        <div class="ingredient-cat">RED WAVELENGTH</div>
+        <h3>Red Light (633nm)</h3>
+        <p>Targets the epidermis and upper dermis. Stimulates fibroblast activity, promotes collagen I and III synthesis, and reduces inflammatory markers. The most-studied wavelength in dermatological phototherapy.</p>
+      </div>
+      <div class="ingredient-row fade-in">
+        <div class="ingredient-cat">NEAR-INFRARED WAVELENGTH</div>
+        <h3>Near-Infrared Light (830nm)</h3>
+        <p>Penetrates deeper into subcutaneous tissue. Absorbed by cytochrome c oxidase to boost mitochondrial ATP production. Increases blood flow, accelerates tissue repair, and supports elastin synthesis.</p>
+      </div>
+      <div class="ingredient-row fade-in">
+        <div class="ingredient-cat">DEVICE SPECIFICATIONS</div>
+        <h3>LED Array</h3>
+        <p>Medical-grade LED diodes covering the full face including forehead, cheeks, nose, chin, and jawline. Wireless, rechargeable, and lightweight (under 200g). Adjustable strap for comfortable fit. Auto-shutoff at 10 minutes.</p>
+      </div>
+      <div class="ingredient-row fade-in">
+        <div class="ingredient-cat">SAFETY & COMPLIANCE</div>
+        <h3>FDA Clearance</h3>
+        <p>FDA-cleared as a Class II medical device for the improvement of wrinkles, fine lines, and skin texture. Eye-safe with built-in shielding. No UV exposure. Suitable for all skin tones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE (DARK) -->
+<section class="lifestyle">
+  <div class="container">
+    <div class="lifestyle-grid fade-in">
+      <div>
+        <h2>Self-Care That Fits Your Life</h2>
+        <p>No appointments. No recurring treatment costs. No invasive procedures. The Glow Reset Mask replaces hundreds of dollars in monthly skincare appointments with a single 10-minute ritual you do at home — in your robe, on your schedule. One device. Years of use. Clinical results without the clinic.</p>
+        <a href="#comparison" class="btn-primary">See How It Compares</a>
+      </div>
+      <div>
+        <img src="images/PDP_LIFESTYLE.png" alt="Woman in robe using Glow Reset Mask at home" width="600" height="600" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON (DARK) -->
+<section class="comparison" id="comparison">
+  <div class="container">
+    <h2 class="section-heading fade-in" style="color:#fff;">Why the Glow Reset Mask Is Different</h2>
+    <table class="fade-in">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Glow Reset Mask™</th>
+          <th>Leading Competitors</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Dual wavelengths (633nm + 830nm)</td><td>✓</td><td>Some</td></tr>
+        <tr><td>Wireless</td><td>✓</td><td>Mostly wired</td></tr>
+        <tr><td>FDA-cleared</td><td>✓</td><td>✓</td></tr>
+        <tr><td>10-minute treatment</td><td>✓</td><td>3–20 min varies</td></tr>
+        <tr><td>90-day money-back guarantee</td><td>✓</td><td>30 days or none</td></tr>
+        <tr><td>Under $200</td><td>✓</td><td>$349–$599</td></tr>
+        <tr><td>Full-face coverage</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Lightweight (&lt;200g)</td><td>✓</td><td>Varies</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2 class="section-heading fade-in">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item fade-in"><div class="faq-q">How often should I use the Glow Reset Mask?</div><div class="faq-a"><div class="faq-a-inner">For best results, use it 3–5 times per week for the first 8 weeks. After that, 2–3 sessions per week maintains results. Each session is just 10 minutes.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">When will I see results?</div><div class="faq-a"><div class="faq-a-inner">Most women notice improved radiance and skin texture within 1–2 weeks. Visible reduction in fine lines typically appears by week 4–6. Full collagen remodeling benefits emerge by week 8–12.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">Is red light therapy safe?</div><div class="faq-a"><div class="faq-a-inner">Yes. Red and near-infrared LED therapy is non-invasive, painless, and emits no UV radiation. The Glow Reset Mask is FDA-cleared as a Class II medical device. It's safe for all skin types and tones.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">Can I use it with my existing skincare routine?</div><div class="faq-a"><div class="faq-a-inner">Absolutely. Use the mask on clean, bare skin before applying serums and moisturizers. Many users report that their serums absorb better and work more effectively after a session — the increased blood flow helps with product penetration.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">Is it wireless?</div><div class="faq-a"><div class="faq-a-inner">Yes. The Glow Reset Mask is fully wireless and rechargeable via USB-C. A single charge lasts approximately 5–7 sessions.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">How does this compare to in-office red light therapy?</div><div class="faq-a"><div class="faq-a-inner">Professional in-office LED panels use the same wavelengths (630–850nm range). The difference is convenience and cost. A single professional session runs $150–$300. The Glow Reset Mask delivers comparable wavelengths for a one-time investment of $197 — less than a single appointment.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">What does the 90-day guarantee cover?</div><div class="faq-a"><div class="faq-a-inner">If you don't see visible improvement in your skin within 90 days of consistent use, contact us for a full refund. No questions, no hoops.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">Does it work on dark skin tones?</div><div class="faq-a"><div class="faq-a-inner">Yes. Red and near-infrared light therapy is effective and safe on all skin tones (Fitzpatrick I–VI). Unlike some laser treatments, LED therapy does not carry a risk of hyperpigmentation.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">Is it FSA/HSA eligible?</div><div class="faq-a"><div class="faq-a-inner">As an FDA-cleared medical device, the Glow Reset Mask may be eligible for FSA/HSA reimbursement. Check with your plan administrator.</div></div></div>
+      <div class="faq-item fade-in"><div class="faq-q">How long does the device last?</div><div class="faq-a"><div class="faq-a-inner">The medical-grade LEDs are rated for 50,000+ hours of use — far beyond a lifetime of regular sessions. The device is built to last years, not months.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <h2 class="fade-in">Start Your Glow Reset</h2>
+    <p class="subtext fade-in">10 minutes a day. 90-day money-back guarantee. Free shipping. 25% off today with code SECRET25.</p>
+    <div class="fade-in">
+      <a href="https://orthocliner.myshopify.com/cart/48025354600603:1?discount=SECRET25" class="btn-white">Try It Risk-Free — $149.25</a>
+      <a href="https://orthocliner.myshopify.com/cart/48025354633371:1?discount=SECRET25" class="btn-secondary">Save More: 2-Pack for Gifting</a>
+    </div>
+    <div class="final-trust fade-in">FDA-Cleared · Wireless · 90-Day Guarantee · 2,400+ 5-Star Reviews</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Shop</h4>
+        <a href="https://orthocliner.myshopify.com/cart/48025354600603:1?discount=SECRET25">Glow Reset Mask</a>
+        <a href="https://orthocliner.myshopify.com/cart/48025354633371:1?discount=SECRET25">2-Pack</a>
+        <a href="https://orthocliner.myshopify.com/cart/48025354666139:1?discount=SECRET25">Bundle</a>
+      </div>
+      <div>
+        <h4>Science</h4>
+        <a href="#technology">How It Works</a>
+        <a href="#clinical">Clinical Research</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Guarantee Policy</a>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Little Miss Mineral</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+    <div class="footer-disclaimer">These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</div>
+  </div>
+</footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const a = item.querySelector('.faq-a');
+    const inner = a.querySelector('.faq-a-inner');
+    if (item.classList.contains('open')) {
+      item.classList.remove('open');
+      a.style.maxHeight = '0';
+    } else {
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight = '0';
+      });
+      item.classList.add('open');
+      a.style.maxHeight = inner.scrollHeight + 'px';
+    }
+  });
+});
+// Scroll fade-in
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
